@@ -44,4 +44,4 @@ GNU General Public License v3.0. See `License` file.
 
 [ffi-factory-examples]: https://github.com/mahadeer13/ffi-factory-examples
 [ffi-tutorial]: https://github.com/node-ffi/node-ffi/wiki/Node-FFI-Tutorial
-[wiki-link]:
+[wiki-link]: https://github.com/mahadeer13/ffi-builder/wiki/ffi-builder-API-Reference
